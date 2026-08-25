@@ -1,0 +1,6 @@
+2pointer
+---------
+-> 3Sum 
+-> remove Duplicates
+
+
