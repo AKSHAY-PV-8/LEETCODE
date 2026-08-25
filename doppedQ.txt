@@ -3,4 +3,17 @@
 -> 3Sum 
 -> remove Duplicates
 
+prefixSUm 
+---------
+Range Sum Query 
+Find Pivot Index 
+Product of Array Except Self 
+Subarray Sum Equals K 
+Contiguous Array 
+Continuous Subarray Sum 
 
+slidingWindow
+--------------
+Longest Repeating Character Replacement
+. Minimum Size Subarray Sum
+Longest Substring Without Repeating Characters
